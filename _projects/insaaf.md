@@ -16,3 +16,5 @@ areas: legal
 </p>
 
 **Publication**: Tripathi, Yogesh, Raghav Donakanti, Sahil Girhepuje, Ishan Kavathekar, Bhaskara Hanuma Vedula, Gokul S. Krishnan, Anmol Goel, Shreya Goyal, Balaraman Ravindran, and Ponnurangam Kumaraguru. "[*InSaAF: Incorporating Safety Through Accuracy and Fairness-Are LLMs Ready for the Indian Legal Domain?.*](https://ebooks.iospress.nl/volumearticle/71031){:target="_blank"}", In Legal Knowledge and Information Systems, pp. 344-351. IOS Press, In 37th International Conference on Legal Knowledge and Information Systems, JURIX 2024.
+
+**Code**: [InSaAF Repository](https://anonymous.4open.science/r/InSaAF-221F/README.md){:target="_blank"}

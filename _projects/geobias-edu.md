@@ -1,13 +1,13 @@
 ---
 layout: project
-title: Safe GenAl for Education
+title: Safe GenAI for Education
 status: completed
 description: Analyzing safety in LLM responses for educational tasks
 theme: fairness
 areas: education
 ---
 
-<h2>Analyzing Geographical Bias in Career Guidance Conversations with LMS</h2>
+<h2>Analyzing Geographical Bias in Career Guidance Conversations with LMs</h2>
 
 **Team**: Krithi Shailya, Akhilesh Kumar Mishra, Gokul S Krishnan, Balaraman Ravindran
 
@@ -18,7 +18,7 @@ areas: education
 **Publication**: Shailya, Krithi, Akhilesh Kumar Mishra, Gokul S. Krishnan, and Balaraman Ravindran. "[*Where Should I Study? Biased Language Models Decide! Evaluating Fairness in LMs for Academic Recommendations.*](https://aclanthology.org/2025.findings-ijcnlp.141/){:target="_blank"}", In Proceedings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics, pp. 2291-2317. 2025.
 
 
-<h2>Safe GenAl for Education: Analyzing QA Safety in LMs</h2>
+<h2>Safe GenAI for Education: Analyzing QA Safety in LMs</h2>
 
 **Team**: Aditya Raj, Gokul S Krishnan, Sanjay Bankapur, Abhilash CB, and Manjunath K. Vanahalli.
 

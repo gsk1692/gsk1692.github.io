@@ -7,7 +7,7 @@ theme: fairness
 areas: safety
 ---
 
-**Team**: Gokul S Krishnan, Santhosh GS, Akshay Govind, Balaraman Ravindran, Sriraam Natarajan
+**Team**: Gokul S Krishnan, Santhosh GS, Akshay Govind, Anindita Sahoo, Balaraman Ravindran, Sriraam Natarajan
 
 **Collaborators**: StARLinG Lab, UT Dallas
 
